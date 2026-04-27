@@ -1,0 +1,20 @@
+---
+description: Append-only dated updates for all project docs
+globs: docs/**/*.md
+alwaysApply: false
+---
+
+# Docs Update Policy
+
+- When the user asks to update documentation, append a new section with today's date.
+- If documentation is updated more than once on the same day, include time in the heading (example: `## 2026-04-22 22:57 - <topic>`).
+- Do not rewrite, replace, or remove previous dated sections unless the user explicitly asks.
+- Prefer adding concise "what changed" and "why" notes instead of restructuring old content.
+- Keep existing historical entries intact for auditability and progress tracking.
+- Apply this to all docs files such as `WORK_LOG.md`, `CHATGPT_BRIEF.md`, `TEST_PROCESS.md`, `BUILD_PROCESS.md`, and `README.md`.
+
+## Example
+
+- Good: add `## 2026-04-22 - <topic>` with new bullets at the end of the relevant doc.
+- Good (second update same day): add `## 2026-04-22 22:57 - <topic>`.
+- Avoid: editing prior day summaries to merge today's updates.

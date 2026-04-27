@@ -1,0 +1,18 @@
+Update:
+1. Docs update log
+2. ChatGPT brief
+
+Rules:
+- .cursor/rules/docs-update-log-policy.mdc
+- Follow existing brief structure
+
+Changes:
+<PASTE CHANGES>
+
+Constraints:
+- Use ONLY provided changes
+- Append/update sections only
+- Do NOT read entire files
+- Do NOT rewrite full files
+- Return ONLY updated sections (diff style)
+- No explanations
